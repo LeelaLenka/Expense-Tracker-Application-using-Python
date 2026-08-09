@@ -14,7 +14,7 @@ saved between runs and can also be opened in Excel/Google Sheets.
 
 ## Requirements
 
-- Python 3.6 or later (no external libraries needed — only the standard
+Python 3.6 or later (no external libraries needed — only the standard
   library modules `csv`, `os`, and `datetime` are used).
 
 ## How to Run
